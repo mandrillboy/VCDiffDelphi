@@ -1,0 +1,37 @@
+# ignore thumbnails created by windows
+Thumbs.db
+
+# Delphi generated binaries (safe to delete)
+*.exe
+*.dll
+*.ocx
+*.bpl
+*.bpi
+*.dcp
+*.so
+*.apk
+*.drc
+*.map
+*.res
+*.rsm
+*.tds
+*.dcu
+*.lib
+
+# Delphi local files
+*.local
+*.identcache
+*.projdata
+*.tvsconfig
+*.dsk
+*.txaPackage
+dunit.ini
+
+# Delphi history and backups
+__history/
+__recovery/
+*.~*
+*.bak
+
+# Exceptions
+!EventLogMessageFile.res
